@@ -4,7 +4,7 @@ Building tools for AI-native development.
 
 ## Projects
 
-### 🌳 [Urðr](https://github.com/Gencayolgun/urdr)
+### 🌳 [Urðr](https://github.com/natureco-official/urdr)
 Tree-structured memory for AI agents. Persistent, 4-root architecture that survives across sessions. OpenCode, Claude Code, OpenClaw, NatureCo, Hermes — one memory system for all agents.
 
 ### 🔍 [CodeDNA](https://github.com/natureco-official/codedna)
